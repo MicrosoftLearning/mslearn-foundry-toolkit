@@ -64,6 +64,13 @@ Extensions in Visual Studio Code enable you to work with tools that assist with 
 1. In the activity bar, select the **Accounts** icon and sign into your Microsoft Azure subscription.
 1. If you have a GitHub account, also sign into GitHub so you can use GitHub Copilot.
 
+## Install the Azure CLI
+
+The Azure command line interface enables you to interact with your Azure subscription from the command line.
+
+1. In a web browser, go to the [Azure CLI installation documentation](https://learn.microsoft.com/cli/azure/install-azure-cli?view=azure-cli-latest){:target="_blank"} at `https://learn.microsoft.com/cli/azure/install-azure-cli?view=azure-cli-latest`.
+2. Follow the instructions to install the Azure CLI on your operating system.
+   
 ## Check your setup
 
 Open a new terminal (in Visual Studio Code, select **Terminal** > **New Terminal**) and check that the tools are available:
